@@ -1,4 +1,4 @@
-# Welcome to the *RaspberryPi* Wiki! 🖥️
+# RaspberryPi
 
 The **RaspberryPi module** implements the instrument cluster and human-machine interface (HMI). It communicates with the vehicle control system to display critical driving information in real time.
 
