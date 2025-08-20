@@ -11,7 +11,7 @@ The **RaspberryPi module** implements the instrument cluster and human-machine i
 * [**[Display Features](https://chatgpt.com/c/689f0881-c0ac-8325-a5c9-20bb8c9a48b2#)**](#) – Speedometer, warning lights, lane indicators, etc.
 * [**[System Setup](https://chatgpt.com/c/689f0881-c0ac-8325-a5c9-20bb8c9a48b2#)**](#) – Installation guide, dependencies, and configuration.
 
-
+___
 
 ## Technical Highlights
 
